@@ -38,7 +38,8 @@ Desktop.ini
 # repowise owner-digest key (local)
 .repowise/events.key
 .repowise/
-.claude/
+.claude/CLAUDE.md
+.claude/worktrees/
 
 # Agent lessons: machine-local (C:\Files\Apps\__CommonShared\agent)
 tasks/lessons.md
